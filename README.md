@@ -1,4 +1,4 @@
-# Halo, saya **Latwhie** (samaran) Daffa Tirta Aditya Candra👋
+# Halo, saya (Latwhie) Daffa Tirta Aditya Candra👋
 
 Saya membangun produk web untuk usaha kecil di Indonesia, dengan satu prinsip: mulai dari masalah pelanggan, bukan dari teknologi yang sedang tren.
 
